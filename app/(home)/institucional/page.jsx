@@ -52,19 +52,19 @@ export default function PageInstitucional() {
         <div className="pageinstitucional__about">
           <div className="pageabout">
             <CardAbout
-              description="Ser uma empresa que por meio da inovação, empenha-se no âmbito do desenvolvimento social e sustentabilidade ambiental. Atuando na fabricação de produtos de qualidade direcionado ao mercado serigráfico brasileiro."
+              description="Ser uma empresa Pernambucana de tintas serigráficas de destaque no mercado nacional, por meio da inovação e produtos de alta qualidade, promovendo assim, o deesenvolvimento econômico dos envolvidos no segmento."
               src="/assets/images/about-missao.png"
               alt="sobre missão"
               title="missão"
             />
             <CardAbout
-              description="Ser reconhecida como uma empresa que fomente o desenvolvimento do mercado regional; Melhoramento do processo produtivo e ambiental."
+              description="Construir relacionamento nos principais Polos Têxteis.<br> Aprimoramento dos produtos e processo produtivo.<br> Promover o conhecimento serigráfico."
               src="/assets/images/about-visao.png"
               alt="sobre visão"
               title="visão"
             />
             <CardAbout
-              description="Temor a DEUS<br> Ética<br> Honestidade<br> Respeito<br> Trabalho em equipe<br> Proatividade"
+              description="Resiliência<br> Inovação<br> Foco no cliente<br> Ética<br> Trabalho em equipe"
               src="/assets/images/about-valores.png"
               alt="sobre valores"
               title="valores"

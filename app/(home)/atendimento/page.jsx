@@ -17,8 +17,8 @@ export default function PageAtendimento() {
             <div className="boxcontent__content">
               <img src="/assets/icons/wpp-icon.png" alt="" />
               <h3>Fale agora com nosso time comercial, nosso atendimento está disponível para esclarecer todas dúvidas.</h3>
-              <ButtonAtv link="https://wa.me/5581982810058" target="_blank" largura="" nome="fale conosco"/>
-              <p>Ou ligue para o número de telefone do comercial (81) 98281-0058</p>
+              <ButtonAtv link="https://wa.me/5581982747208" target="_blank" largura="" nome="fale conosco"/>
+              <p>Ou ligue para o número de telefone do comercial (81) 9 8274 7208</p>
             </div>
           </div>
         </div>

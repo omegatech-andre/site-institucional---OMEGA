@@ -7,7 +7,7 @@ export const data = [
   {
     id: '2',
     pergunta: 'Onde a ômega se localiza?',
-    resposta: 'A indústria Ômega se localiza na Rua: Ayrton Senna, 65, Bairro: Maria Auxiliadora, CEP: 55038-730. Caruaru – Pernambuco. Telefone: 81 2161-1330'
+    resposta: 'A indústria Ômega se localiza na Rua: Ayrton Senna, 65, Bairro: Maria Auxiliadora, CEP: 55038-730. Caruaru – Pernambuco. Telefone: 81 9 8274 7208'
   },
   {
     id: '3',
@@ -22,7 +22,7 @@ export const data = [
   {
     id: '5',
     pergunta: 'Qual horário de funcionamento da Indústria Ômega?',
-    resposta: 'O horário de funcionamento da Indústria é das 07 horas às 17h30. Na sexta, das 07 horas às 16h30.'
+    resposta: 'O horário de funcionamento da Indústria é das 08:00 às 12:00 e das 13:00 às 17:24 de segunda a sexta-feira.'
   },
   {
     id: '6',

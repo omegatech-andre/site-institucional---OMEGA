@@ -28,7 +28,7 @@ export const data = [
     image: '/assets/icons/whatsapp-canais.png',
     nome: 'Ômega Screen WhatsApp',
     description: 'Fale agora com nosso time comercial, nosso atendimento está pronto para tirar todas as suas dúvidas',
-    link: 'https://wa.me/5581982810058',
+    link: 'https://wa.me/5581982747208',
     cta: 'fale conosco'
   },
   {

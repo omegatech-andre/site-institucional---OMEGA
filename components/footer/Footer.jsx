@@ -61,7 +61,7 @@ export default function Footer() {
                                             <li><Link href="https://www.linkedin.com/company/%C3%B4mega-ind%C3%BAstria-e-com%C3%A9rcio-de-tintas-ltda/" target="_blank"><SiLinkedin size={20} />Linkedin</Link></li>
                                             <li><Link href="https://www.youtube.com/channel/UCwd1QoM-ApQ0c1cBZXpJMKQ" target="_blank"><SiYoutube size={20} />Youtube</Link></li>
                                             <li><Link href="https://www.tiktok.com/@omegascreen.ind?is_from_webapp=1&sender_device=pc" target="_blank"><SiTiktok size={20} />Tiktok</Link></li>
-                                            <li><Link href="https://wa.me/5581982810058" target="_blank"><SiWhatsapp size={20} />Whatsapp</Link></li>
+                                            <li><Link href="https://wa.me/5581982747208" target="_blank"><SiWhatsapp size={20} />Whatsapp</Link></li>
                                             <li><Link href="https://www.facebook.com/profile.php?id=100086183216972" target="_blank"><SiFacebook size={20} />Facebook</Link></li>
                                         </ul>
                                     </div>
@@ -76,7 +76,7 @@ export default function Footer() {
                                         <p>Rua Ayrton Senna 65 - Boa Vista - Caruaru - PE</p>
                                         <p>CEP 55038-730</p>
                                         <p>CNPJ 43.434.708/0001-63</p>
-                                        <p><strong>TELEFONE: (81) 2161-1330</strong></p>
+                                        <p><strong>TELEFONE: (81) 9 8274 7208</strong></p>
                                     </div>
                                 </div>
                             </div>
