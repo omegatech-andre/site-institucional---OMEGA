@@ -52,7 +52,7 @@ export default function PageInstitucional() {
         <div className="pageinstitucional__about">
           <div className="pageabout">
             <CardAbout
-              description="Ser uma empresa Pernambucana de tintas serigráficas de destaque no mercado nacional, por meio da inovação e produtos de alta qualidade, promovendo assim, o deesenvolvimento econômico dos envolvidos no segmento."
+              description="Ser uma empresa Pernambucana de tintas serigráficas de destaque no mercado nacional, por meio da inovação e produtos de alta qualidade, promovendo assim, o desenvolvimento econômico dos envolvidos no segmento."
               src="/assets/images/about-missao.png"
               alt="sobre missão"
               title="missão"
