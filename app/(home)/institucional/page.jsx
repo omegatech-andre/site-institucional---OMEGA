@@ -21,12 +21,10 @@ export default function PageInstitucional() {
             mais cor e intensidade.
           </h2>
           <h2>
-            A nossa missão é ser uma empresa que por meio da inovação,
-            empenha-se no âmbito do desenvolvimento social e sustentável,
-            atuando na fabricação de produtos de qualidade direcionando ao
-            mercado serigráfico. Com a visão de ser reconhecida como uma empresa
-            que fomente o desenvolvimento do mercado regional e no melhoramento
-            do processo produtivo e ambiental.
+            A nossa missão é ser uma empresa Pernambucana de tintas serigráficas
+            de destaque no mercado nacional, por meio da inovação e produtos de
+            alta qualidade, promovendo assim, o desenvolvimento econômico dos
+            envolvidos no segmento.
           </h2>
         </div>
         <div className="pageinstitucional__content">
